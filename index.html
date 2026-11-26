@@ -3,38 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Static Website</title>
+    <title>Interactive Website</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
-        <h1>Welcome to My Website</h1>
-        <p>Simple HTML, CSS & JavaScript Demo</p>
+        <h1>Interactive Website</h1>
+        <p>Built with HTML, CSS & JavaScript</p>
+
+        <button id="themeBtn"> Dark Mode</button>
     </header>
 
-    <nav>
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
-    </nav>
+    <section class="hero">
+        <h2>Welcome!</h2>
+        <p>Click the button below to interact with the page.</p>
 
-    <main>
-        <section class="content">
-            <h2>Hello!</h2>
-            <p>This is a simple static website created using HTML, CSS, and JavaScript.</p>
+        <button id="actionBtn">Click Here</button>
 
-            <button id="welcomeBtn">Click Me</button>
-            <p id="message"></p>
-        </section>
-    </main>
+        <div id="result"></div>
+    </section>
 
-    <footer>
-        <p>&copy; 2026 My Website. All Rights Reserved.</p>
-    </footer>
+    <section class="cards">
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Structure of the website.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Styles and animations.</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Adds dynamic interactions.</p>
+        </div>
+    </section>
 
     <script src="script.js"></script>
 </body>
