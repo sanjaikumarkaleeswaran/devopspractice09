@@ -1,22 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+function showWorkflow() {
+    document.getElementById("output").innerHTML = `
+        <h3>CI/CD Workflow Steps</h3>
+        <ol>
+            <li>Developer pushes code to GitHub.</li>
+            <li>GitHub Actions workflow is triggered.</li>
+            <li>Files are validated.</li>
+            <li>JavaScript syntax is checked.</li>
+            <li>Website files are packaged.</li>
+            <li>Build is completed successfully.</li>
+            <li>Website is deployed to GitHub Pages.</li>
+        </ol>
+    `;
+}
 
-    <div class="container">
-        <h1>Welcome to My Website</h1>
-        <p>This is a basic HTML, CSS, and JavaScript project.</p>
-
-        <button onclick="showMessage()">Click Me</button>
-
-        <p id="message"></p>
-    </div>
-
-    <script src="script.js"></script>
-</body>
-</html>
+function showSuccess() {
+    document.getElementById("output").innerHTML = `
+        <h3 style="color:green;">✅ Deployment Successful</h3>
+        <p>
+            The workflow passed all validation checks and the
+            website has been deployed successfully using GitHub Pages.
+        </p>
+    `;
+}
