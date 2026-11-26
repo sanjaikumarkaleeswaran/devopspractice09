@@ -1,22 +1,37 @@
-const actionBtn = document.getElementById("actionBtn");
-const result = document.getElementById("result");
-const themeBtn = document.getElementById("themeBtn");
+document.addEventListener("DOMContentLoaded", () => {
 
-let count = 0;
+    const actionBtn = document.getElementById("actionBtn");
+    const result = document.getElementById("result");
+    const themeBtn = document.getElementById("themeBtn");
 
-actionBtn.addEventListener("click", () => {
-    count++;
+    let count = 0;
 
-    result.innerHTML =
-        ` You clicked the button ${count} times!`;
-});
+    actionBtn.addEventListener("click", () => {
+        count++;
 
-themeBtn.addEventListener("click", () => {
-    document.body.classList.toggle("dark");
+        const messages = [
+            " Great Job!",
+            " Awesome!",
+            " Keep Going!",
+            " You're Doing Great!",
+            "⭐ Amazing Click!"
+        ];
 
-    if(document.body.classList.contains("dark")){
-        themeBtn.innerHTML = "☀️ Light Mode";
-    }else{
-        themeBtn.innerHTML = " Dark Mode";
-    }
+        const randomMessage =
+            messages[Math.floor(Math.random() * messages.length)];
+
+        result.innerHTML =
+            `${randomMessage}<br>You clicked ${count} times`;
+    });
+
+    themeBtn.addEventListener("click", () => {
+        document.body.classList.toggle("dark");
+
+        if(document.body.classList.contains("dark")){
+            themeBtn.textContent = "☀️ Light Mode";
+        } else {
+            themeBtn.textContent = " Dark Mode";
+        }
+    });
+
 });
