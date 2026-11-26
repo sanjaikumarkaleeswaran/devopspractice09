@@ -1,4 +1,4 @@
-function showMessage() {
-    document.getElementById("message").innerText =
-        "Hello! JavaScript is working successfully.";
-}
+document.getElementById("welcomeBtn").addEventListener("click", function () {
+    document.getElementById("message").textContent =
+        "Thank you for visiting our website!";
+});

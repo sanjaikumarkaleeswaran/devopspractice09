@@ -1,24 +1,41 @@
-function showWorkflow() {
-    document.getElementById("output").innerHTML = `
-        <h3>CI/CD Workflow Steps</h3>
-        <ol>
-            <li>Developer pushes code to GitHub.</li>
-            <li>GitHub Actions workflow is triggered.</li>
-            <li>Files are validated.</li>
-            <li>JavaScript syntax is checked.</li>
-            <li>Website files are packaged.</li>
-            <li>Build is completed successfully.</li>
-            <li>Website is deployed to GitHub Pages.</li>
-        </ol>
-    `;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Static Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-function showSuccess() {
-    document.getElementById("output").innerHTML = `
-        <h3 style="color:green;">✅ Deployment Successful</h3>
-        <p>
-            The workflow passed all validation checks and the
-            website has been deployed successfully using GitHub Pages.
-        </p>
-    `;
-}
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>Simple HTML, CSS & JavaScript Demo</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="content">
+            <h2>Hello!</h2>
+            <p>This is a simple static website created using HTML, CSS, and JavaScript.</p>
+
+            <button id="welcomeBtn">Click Me</button>
+            <p id="message"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Website. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
